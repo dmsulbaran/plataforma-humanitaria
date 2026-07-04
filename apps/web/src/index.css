@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: oklch(0.97 0.015 256.37);
+  --color-primary-100: oklch(0.93 0.034 256.37);
+  --color-primary-500: oklch(0.55 0.17 256.37);
+  --color-primary-600: oklch(0.48 0.17 256.37);
+  --color-primary-700: oklch(0.40 0.16 256.37);
+  --color-primary-900: oklch(0.24 0.10 256.37);
+
+  --color-accent-50: oklch(0.98 0.016 70);
+  --color-accent-500: oklch(0.68 0.19 70);
+  --color-accent-600: oklch(0.60 0.19 70);
+
+  --color-danger-500: oklch(0.62 0.22 29);
+  --color-danger-600: oklch(0.54 0.22 29);
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Micro-animaciones para interactividad premium */
+.btn-transition {
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  .glassmorphism {
+    background: rgba(22, 23, 29, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
